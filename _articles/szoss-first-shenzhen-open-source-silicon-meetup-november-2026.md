@@ -41,9 +41,9 @@ Today the market for open-source silicon is tiny. There are very few open PDKs a
 
 Look at what happened to printed circuit boards. Cheap, easy-to-use manufacturers such as JLC, together with the open-source work of KiCad, made PCBs roughly 100 times cheaper than they used to be. That is my own estimate, not a measured figure, but it matches what I have seen over the years: a board that was once a project in itself is now an order form.
 
-I expect the same thing for chips, driven by the same three ingredients: open toolchains, open PDKs and more multi-project wafer runs (MPWs). [wafer.space](https://wafer.space) and [Tiny Tapeout](https://tinytapeout.com) have shown over the past years that this works. What is still missing is the part after the foundry. A wafer arrives, and then someone has to thin it, dice it, bond it onto a board, test it and ship it.
+I expect the same thing for chips, driven by the same three ingredients: open toolchains, open PDKs and more multi-project wafer runs (MPWs). [wafer.space](https://wafer.space) and [Tiny Tapeout](https://tinytapeout.com) have shown over the past years that this works. What is still missing is the part after the foundry: turning the wafer that arrives into something you can actually use.
 
-That is the problem we are going after at Outerfab. We are the driving force behind cheaper post-processing for small-volume production: from the wafer that leaves the foundry to a working board. We are based in Shenzhen, run by Europeans, and we have the local contacts to get this done. The goal is that ordering your own chip becomes as easy as ordering your own board.
+That is the problem we are going after at Outerfab. We bundle everything post-fab in one place to make the market more accessible, and we are the driving force behind cheaper post-processing for small-volume production. We are based in Shenzhen, run by Europeans, and we have the local contacts to get this done. The goal is that ordering your own chip becomes as easy as ordering your own board.
 
 Some numbers, again from my own experience and not from a price list: post-processing for a single chip can cost around 15 USD today. We have set ourselves the target of reducing that by a factor of ten. I will report back on how that goes.
 
