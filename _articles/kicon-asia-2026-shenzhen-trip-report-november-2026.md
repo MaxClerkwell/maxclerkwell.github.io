@@ -90,4 +90,4 @@ This year I was only a speaker. I have also handed over the organisation of KiCo
 
 ## Where this goes
 
-The generator, the editor and the importer are in the [open.cob.json](https://github.com/MaxClerkwell/open.cob.json) repository, under CC BY 4.0. If you have a chip of your own, a GDS or OASIS file, run it through and tell me what broke. There was also a second Shenzhen talk this week, at SZOSS, which covers my earlier CoB work. That is the next post.
+The generator, the editor and the importer are in the [open.cob.json](https://github.com/MaxClerkwell/open.cob.json) repository, under CC BY 4.0. If you have a chip of your own, a GDS or OASIS file, run it through and tell me what broke. There was also a second Shenzhen talk this week, at SZOSS, which covers my earlier CoB work. I wrote that up in [the SZOSS report](/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/).

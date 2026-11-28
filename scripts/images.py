@@ -45,6 +45,10 @@ THIRD_PARTY = {
     "assets/posts/zero-to-one-python-libraries-environments-june-2026/python-logo.png",
     "assets/posts/from-aristotle-to-the-bit-july-2026/claude-shannon.jpg",
     "assets/posts/cunninghams-law-june-2026/cunninghams-law-quora.png",
+    "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-speakers-group.jpg",
+    "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-audience.jpg",
+    "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/stephan-talk-bare-die.jpg",
+    "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-conversations.jpg",
 }
 # Display files whose master already exists under another name.
 ALIAS = {

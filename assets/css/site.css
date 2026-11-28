@@ -1364,3 +1364,8 @@ a.post-tag { text-decoration: none; }
 .falstad-embed { display: block; }
 .falstad-embed .ig-embed-card { width: 100%; }
 .falstad-embed iframe { width: 100%; display: block; background: #000; }
+
+/* two-click YouTube embed reuses the card styles above, but spans the text column */
+.yt-embed { display: block; }
+.yt-embed .ig-embed-card { width: 100%; }
+.yt-embed iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; display: block; background: #000; border: 0; }

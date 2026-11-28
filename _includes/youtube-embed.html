@@ -1,0 +1,32 @@
+{% comment %}
+  Two-click embed of a YouTube video (GDPR / § 25 TDDDG).
+
+  Nothing is loaded from youtube.com or ytimg.com until the reader clicks
+  "Load video": no iframe, no thumbnail. Until then the page shows a local
+  placeholder card with a link that opens the video on youtube.com in a new
+  tab. A "remember" checkbox stores the choice in localStorage of the reader's
+  own browser (key "youtube-embed-consent"); no cookie is set by this site.
+  The player is loaded from youtube-nocookie.com. See /privacy/#youtube.
+
+  Usage:
+    {% include youtube-embed.html id="VIDEO_ID" title="Video title" %}
+{% endcomment %}
+<div class="ig-embed yt-embed" data-yt-id="{{ include.id }}" data-yt-title="{{ include.title | escape }}">
+  <div class="ig-embed-card">
+    <p class="ig-embed-kicker"><i class="fab fa-youtube" aria-hidden="true"></i> Video</p>
+    <p class="ig-embed-title">{{ include.title }}</p>
+    <p class="ig-embed-text">
+      This video is hosted on YouTube (Google). Loading it here sends your IP
+      address and browser data to YouTube's servers.
+      <a href="{{ '/privacy/#youtube' | relative_url }}">Privacy notice</a>
+    </p>
+    <div class="ig-embed-actions">
+      <button type="button" class="ig-embed-load">Load video</button>
+      <a class="ig-embed-link" href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener noreferrer">Open on youtube.com</a>
+    </div>
+    <label class="ig-embed-remember">
+      <input type="checkbox" class="ig-embed-remember-box">
+      Always load YouTube videos in this browser
+    </label>
+  </div>
+</div>
