@@ -2353,3 +2353,93 @@
   - skidl
   dct_master: 3.2
   dct_display: 4.9
+- file: /assets/images/kicon-asia-2026-shenzhen-trip-report-november-2026/esd-caps-selfie.jpg
+  display: /assets/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/esd-caps-selfie.jpg
+  post: kicon-asia-2026-shenzhen-trip-report-november-2026
+  title: Selfie of Stephan Bökelmann and Meihui Huang, both wearing yellow ESD caps; Meihui also wears a yellow ESD jacket with t
+  description: 'Selfie of Stephan Bökelmann and Meihui Huang, both wearing yellow ESD caps; Meihui also wears a yellow ESD jacket with the Huaqiu logo, Stephan has a red Huaqiu lanyard around his neck — from the article “KiCon Asia 2026 in Shenzhen: A Talk Swapped at the Last Minute and a Factory Full of Robots” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - kicad
+  - conferences
+  - chip-on-board
+  - open-source
+  - pcb
+  - shenzhen
+  dct_master: 39.7
+  dct_display: 9.9
+- file: /assets/images/kicon-asia-2026-shenzhen-trip-report-november-2026/huaqiangbei-night-view.jpg
+  display: /assets/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/huaqiangbei-night-view.jpg
+  post: kicon-asia-2026-shenzhen-trip-report-november-2026
+  title: 'Night view from a hotel room over Huaqiangbei in Shenzhen: the tall octagonal tower of SEG Plaza under low clouds, surro'
+  description: 'Night view from a hotel room over Huaqiangbei in Shenzhen: the tall octagonal tower of SEG Plaza under low clouds, surrounded by lit office and residential towers — from the article “KiCon Asia 2026 in Shenzhen: A Talk Swapped at the Last Minute and a Factory Full of Robots” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - kicad
+  - conferences
+  - chip-on-board
+  - open-source
+  - pcb
+  - shenzhen
+  dct_master: 18.1
+  dct_display: 3.8
+- file: /assets/images/kicon-asia-2026-shenzhen-trip-report-november-2026/huaqiu-logo-wall.jpg
+  display: /assets/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/huaqiu-logo-wall.jpg
+  post: kicon-asia-2026-shenzhen-trip-report-november-2026
+  title: Stephan Bökelmann in a cap and dark green T-shirt giving a thumbs up in front of a wall logo with the red Huaqiu emblem,
+  description: 'Stephan Bökelmann in a cap and dark green T-shirt giving a thumbs up in front of a wall logo with the red Huaqiu emblem, the characters 华秋 and the address www.huaqiu.com — from the article “KiCon Asia 2026 in Shenzhen: A Talk Swapped at the Last Minute and a Factory Full of Robots” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - kicad
+  - conferences
+  - chip-on-board
+  - open-source
+  - pcb
+  - shenzhen
+  dct_master: 46.8
+  dct_display: 7.8
+- file: /assets/images/kicon-asia-2026-shenzhen-trip-report-november-2026/smt-reflow-oven.jpg
+  display: /assets/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/smt-reflow-oven.jpg
+  post: kicon-asia-2026-shenzhen-trip-report-november-2026
+  title: 'SMT production hall at NextPCB: a long reflow oven in the foreground, stacked PCB magazine racks standing in floor areas'
+  description: 'SMT production hall at NextPCB: a long reflow oven in the foreground, stacked PCB magazine racks standing in floor areas marked with blue tape, more lines and signal lights stretching into the bright hall behind — from the article “KiCon Asia 2026 in Shenzhen: A Talk Swapped at the Last Minute and a Factory Full of Robots” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - kicad
+  - conferences
+  - chip-on-board
+  - open-source
+  - pcb
+  - shenzhen
+  dct_master: 21.7
+  dct_display: 6.2
+- file: /assets/images/kicon-asia-2026-shenzhen-trip-report-november-2026/suited-up-at-the-lectern.jpg
+  display: /assets/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/suited-up-at-the-lectern.jpg
+  post: kicon-asia-2026-shenzhen-trip-report-november-2026
+  title: 'Stephan Bökelmann in a grey suit and red bow tie behind the KiCon 2026 Asia lectern on a red-carpeted stage; the screen '
+  description: 'Stephan Bökelmann in a grey suit and red bow tie behind the KiCon 2026 Asia lectern on a red-carpeted stage; the screen next to him shows a coffee break slide — from the article “KiCon Asia 2026 in Shenzhen: A Talk Swapped at the Last Minute and a Factory Full of Robots” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/kicon-asia-2026-shenzhen-trip-report-november-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - kicad
+  - conferences
+  - chip-on-board
+  - open-source
+  - pcb
+  - shenzhen
+  dct_master: 31.9
+  dct_display: 6.0
