@@ -38,7 +38,7 @@ This is the third KiCon report from me in a row, so a short look back first. In 
 
 The programme still lists me with a talk on generating structured LaTeX documentation from KiCad. That was the plan. A few days before the conference I changed my mind. Given what is happening around chip-on-board at the moment, with shared runs putting bare dies into the hands of people who have never bonded one, the CoB material simply felt more important than documentation tooling. So I swapped.
 
-There is a second reason. I am currently founding [Outerfab](https://outerfab.com) together with [Giovanni Schirinzi](https://outerfab.com/about/) and [Stuart Childs](https://saladss.github.io), a company for post-fab services on small silicon batches, with chip-on-board wire bonding among them. The open.cob.json topic is very close to what we are building, so it made sense to talk about it in Shenzhen. Outerfab gets its own post on 7 December, so I will leave it at that for now.
+There is a second reason. I am currently founding [Outerfab](https://outerfab.com) together with [Giovanni Schirinzi](https://outerfab.com/about/) and [Stuart Childs](https://saladss.github.io), a company for post-fab services on small silicon batches, with chip-on-board wire bonding among them. The open.cob.json topic is very close to what we are building, so it made sense to talk about it in Shenzhen.
 
 The new talk was **"From Bare Die to Bonded Board: Chip-on-Board Meets KiCad"**, with the subtitle "Describe the chip once, generate the rest". The slides are public and archived with a DOI:
 

@@ -49,6 +49,8 @@ THIRD_PARTY = {
     "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-audience.jpg",
     "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/stephan-talk-bare-die.jpg",
     "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-conversations.jpg",
+    "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-demo-table.jpg",
+    "assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-wafer.jpg",
 }
 # Display files whose master already exists under another name.
 ALIAS = {
