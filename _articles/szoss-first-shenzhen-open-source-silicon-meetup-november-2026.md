@@ -6,7 +6,7 @@ description: "Report from the first Shenzhen Open Source Silicon Meetup (SZOSS) 
 tags: [outerfab, open-source-silicon, chip-on-board, wire-bonding, shenzhen, conferences]
 keywords: "SZOSS, SZOSS 2026, Shenzhen Open Source Silicon Meetup, open source silicon Shenzhen, Outerfab, post-fab, small volume production, chip-on-board, wire bonding, wafer.space, Tiny Tapeout, ECOS, One Student One Chip, Tim Ansell, Biwei Xie, Stuart Childs, Chaihuo Maker Space, open PDK, open.cob.json"
 image: /assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-speakers-group.jpg
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-03
 mentions_ids: [https://outerfab.com/#org, https://saladss.github.io/#person, https://outerfab.com/#giovanni-schirinzi]
 event:
   name: "1st Shenzhen Open Source Silicon Meetup (SZOSS)"
@@ -71,7 +71,7 @@ Between the talks there was plenty to look at. The demo tables held small boards
 All four talks were recorded and are on the [Outerfab YouTube channel](https://www.youtube.com/@outerfab):
 
 - **[Tim Ansell](https://x.com/mithro), founder of [wafer.space](https://wafer.space).** At Google, Tim helped bring the SkyWater SKY130 open PDK and the Open MPW shuttle programme to the community, and he started SymbiFlow, now F4PGA. His talk was a long journey from his first chip at Google and efabless to where open silicon stands today. [Watch the talk](https://www.youtube.com/watch?v=V2qjnuvt1fE).
-- **Biwei Xie, Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.** Biwei leads [ECOS Open Silicon](https://x.com/openecos), a roadmap that spans open-source EDA, IP, PDKs, tapeout services and talent development. He presented the One Student One Chip programme. It is super cool, and I was impressed by how he champions it in China. [Watch the talk](https://www.youtube.com/watch?v=8wMvwNlH5c0).
+- **[Biwei Xie](https://people.ucas.ac.cn/~biwei), Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.** Biwei leads [ECOS Open Silicon](https://x.com/openecos), a roadmap that spans open-source EDA, IP, PDKs, tapeout services and talent development. He presented the One Student One Chip programme. It is super cool, and I was impressed by how he champions it in China. [Watch the talk](https://www.youtube.com/watch?v=8wMvwNlH5c0).
 - **[Stuart Childs](https://x.com/sc_r), my co-founder at Outerfab,** who is also Production Manager at Tiny Tapeout and chip-on-board packaging lead at wafer.space. His talk was an exciting overview of the open silicon ecosystem. [Watch the talk](https://www.youtube.com/watch?v=cqfpVFFhSKg). You can find more about him on [his own site](https://saladss.github.io/).
 - **Me,** with a talk on wire bonding and chip-on-board. More on that below.
 
