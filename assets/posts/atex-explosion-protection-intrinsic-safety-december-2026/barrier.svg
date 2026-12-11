@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<title>Principle of a Zener barrier</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9db6d4"/></marker>
+</defs>
+<rect width="1040" height="340" fill="#0c1020"/>
+<rect x="20" y="20" width="560" height="300" rx="10" fill="#4fd18b" fill-opacity="0.05"/>
+<rect x="580" y="20" width="440" height="300" rx="10" fill="#ff5a5a" fill-opacity="0.07"/>
+<line x1="580" y1="20" x2="580" y2="320" stroke="#ff5a5a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="40" y="48" font-size="13" fill="#4fd18b" text-anchor="start" font-weight="700" >SAFE AREA</text>
+<text x="1000" y="48" font-size="13" fill="#ff5a5a" text-anchor="end" font-weight="700" >HAZARDOUS AREA</text>
+<circle cx="80" cy="130" r="6" fill="#0c1020" stroke="#eef2ff" stroke-width="2"/><circle cx="80" cy="260" r="6" fill="#0c1020" stroke="#eef2ff" stroke-width="2"/>
+<text x="80" y="112" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400" >24 V supply</text>
+<text x="80" y="286" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400" >0 V</text>
+<path d="M86,130 H140 M210,130 H400 M480,130 H800" stroke="#eef2ff" stroke-width="2" fill="none"/>
+<rect x="140" y="118" width="70" height="24" rx="4" fill="#0c1020" stroke="#ffb020" stroke-width="2"/><line x1="140" y1="130" x2="210" y2="130" stroke="#ffb020" stroke-width="1.5"/>
+<text x="175" y="108" font-size="14" fill="#ffb020" text-anchor="middle" font-weight="600" >fuse</text>
+<text x="175" y="164" font-size="12" fill="#9db6d4" text-anchor="middle" font-weight="400" >protects the</text>
+<text x="175" y="180" font-size="12" fill="#9db6d4" text-anchor="middle" font-weight="400" >Zener diodes</text>
+<rect x="400" y="117" width="80" height="26" fill="#0c1020" stroke="#1a9fff" stroke-width="2"/>
+<text x="440" y="108" font-size="14" fill="#1a9fff" text-anchor="middle" font-weight="600" >300 Ω</text>
+<text x="440" y="164" font-size="12" fill="#9db6d4" text-anchor="middle" font-weight="400" >limits the</text>
+<text x="440" y="180" font-size="12" fill="#9db6d4" text-anchor="middle" font-weight="400" >current</text>
+<line x1="270" y1="130" x2="270" y2="260" stroke="#eef2ff" stroke-width="2"/>
+<circle cx="270" cy="130" r="3.5" fill="#eef2ff"/><circle cx="270" cy="260" r="3.5" fill="#eef2ff"/>
+<path d="M257,208 L283,208 L270,186 Z" fill="#0c1020" stroke="#4fd18b" stroke-width="2"/>
+<path d="M251,192 L257,186 L283,186 L289,180" fill="none" stroke="#4fd18b" stroke-width="2"/>
+<line x1="330" y1="130" x2="330" y2="260" stroke="#eef2ff" stroke-width="2"/>
+<circle cx="330" cy="130" r="3.5" fill="#eef2ff"/><circle cx="330" cy="260" r="3.5" fill="#eef2ff"/>
+<path d="M317,208 L343,208 L330,186 Z" fill="#0c1020" stroke="#4fd18b" stroke-width="2"/>
+<path d="M311,192 L317,186 L343,186 L349,180" fill="none" stroke="#4fd18b" stroke-width="2"/>
+<text x="300" y="286" font-size="14" fill="#4fd18b" text-anchor="middle" font-weight="600" >redundant Zener diodes</text>
+<text x="300" y="304" font-size="12" fill="#9db6d4" text-anchor="middle" font-weight="400" >clamp the voltage</text>
+<path d="M86,260 H800" stroke="#eef2ff" stroke-width="2" fill="none"/>
+<rect x="800" y="100" width="170" height="190" rx="8" fill="#0c1020" stroke="#eef2ff" stroke-width="2"/>
+<text x="885" y="188" font-size="16" fill="#eef2ff" text-anchor="middle" font-weight="600" >sensor</text>
+<text x="885" y="210" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400" >Ui, Ii, Pi</text>
+<text x="885" y="228" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400" >Ci, Li</text>
+<text x="600" y="86" font-size="13" fill="#9db6d4" text-anchor="start" font-weight="400" >What can ever come out:</text>
+<text x="600" y="108" font-size="14" fill="#eef2ff" text-anchor="start" font-weight="600" >Uo = 28 V</text>
+<text x="600" y="154" font-size="14" fill="#eef2ff" text-anchor="start" font-weight="600" >Io = 93 mA</text>
+<text x="600" y="174" font-size="14" fill="#eef2ff" text-anchor="start" font-weight="600" >Po = 0.65 W</text>
+<text x="600" y="286" font-size="12" fill="#9db6d4" text-anchor="start" font-weight="400" >cable adds capacitance</text>
+<text x="600" y="302" font-size="12" fill="#9db6d4" text-anchor="start" font-weight="400" >and inductance</text>
+</svg>
