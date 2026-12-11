@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<title>The gold ball bonding cycle in six steps</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9db6d4"/></marker></defs>
+<rect width="1040" height="340" fill="#0c1020"/>
+<rect x="14" y="20" width="164" height="300" rx="8" fill="none" stroke="#2a4468"/><text x="28" y="46" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">1</text><text x="46" y="46" font-size="15" fill="#eef2ff" text-anchor="start" font-weight="600">spark</text>
+<rect x="22" y="250" width="148" height="14" fill="#16233a" stroke="#2a4468"/><rect x="32" y="220" width="56" height="30" fill="#ff7a1a" fill-opacity="0.85"/><rect x="62" y="216" width="20" height="4" fill="#cfd8e6"/><rect x="126" y="246" width="36" height="4" fill="#f2c14e"/>
+<path d="M55,100 L55,148 L65,170 L70,170 L70,100 Z M89,100 L89,148 L79,170 L74,170 L74,100 Z" fill="#5d6b80" stroke="#9db6d4" stroke-width="1"/>
+<rect x="64" y="82" width="5" height="14" fill="#9db6d4"/><rect x="75" y="82" width="5" height="14" fill="#9db6d4"/>
+<path d="M72,74 L72,178" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="72" cy="185" r="8" fill="#f2c14e"/>
+<path d="M124,200 l-10,-6 l6,-3 l-12,-6 l6,-3 l-12,-4" fill="none" stroke="#1a9fff" stroke-width="2"/>
+<rect x="122" y="196" width="34" height="7" fill="#9db6d4"/>
+<text x="96.0" y="278" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">a spark melts the</text><text x="96.0" y="295" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">wire end into a</text><text x="96.0" y="312" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">free air ball</text>
+<rect x="186" y="20" width="164" height="300" rx="8" fill="none" stroke="#2a4468"/><text x="200" y="46" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">2</text><text x="218" y="46" font-size="15" fill="#eef2ff" text-anchor="start" font-weight="600">ball bond</text>
+<rect x="194" y="250" width="148" height="14" fill="#16233a" stroke="#2a4468"/><rect x="204" y="220" width="56" height="30" fill="#ff7a1a" fill-opacity="0.85"/><rect x="234" y="216" width="20" height="4" fill="#cfd8e6"/><rect x="298" y="246" width="36" height="4" fill="#f2c14e"/>
+<path d="M244,111 L244,207" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<ellipse cx="244" cy="211" rx="10" ry="5.5" fill="#f2c14e"/>
+<path d="M227,137 L227,185 L237,207 L242,207 L242,137 Z M261,137 L261,185 L251,207 L246,207 L246,137 Z" fill="#5d6b80" stroke="#9db6d4" stroke-width="1"/>
+<rect x="230" y="119" width="5" height="14" fill="#9db6d4"/><rect x="253" y="119" width="5" height="14" fill="#9db6d4"/>
+<path d="M270,167 l8,5 l-8,5 l8,5 l-8,5" fill="none" stroke="#ffb020" stroke-width="2"/>
+<text x="268.0" y="278" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">heat, force and</text><text x="268.0" y="295" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">ultrasound weld the</text><text x="268.0" y="312" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">ball to the pad</text>
+<rect x="358" y="20" width="164" height="300" rx="8" fill="none" stroke="#2a4468"/><text x="372" y="46" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">3</text><text x="390" y="46" font-size="15" fill="#eef2ff" text-anchor="start" font-weight="600">loop</text>
+<rect x="366" y="250" width="148" height="14" fill="#16233a" stroke="#2a4468"/><rect x="376" y="220" width="56" height="30" fill="#ff7a1a" fill-opacity="0.85"/><rect x="406" y="216" width="20" height="4" fill="#cfd8e6"/><rect x="470" y="246" width="36" height="4" fill="#f2c14e"/>
+<ellipse cx="416" cy="211" rx="10" ry="5.5" fill="#f2c14e"/>
+<path d="M416,208 L416,176 Q416,158 454,154 L454,58" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M437,84 L437,132 L447,154 L452,154 L452,84 Z M471,84 L471,132 L461,154 L456,154 L456,84 Z" fill="#5d6b80" stroke="#9db6d4" stroke-width="1"/>
+<rect x="440" y="66" width="5" height="14" fill="#9db6d4"/><rect x="463" y="66" width="5" height="14" fill="#9db6d4"/>
+<text x="440.0" y="278" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">wire pays out,</text><text x="440.0" y="295" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">the capillary shapes</text><text x="440.0" y="312" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">the loop</text>
+<rect x="530" y="20" width="164" height="300" rx="8" fill="none" stroke="#2a4468"/><text x="544" y="46" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">4</text><text x="562" y="46" font-size="15" fill="#eef2ff" text-anchor="start" font-weight="600">stitch</text>
+<rect x="538" y="250" width="148" height="14" fill="#16233a" stroke="#2a4468"/><rect x="548" y="220" width="56" height="30" fill="#ff7a1a" fill-opacity="0.85"/><rect x="578" y="216" width="20" height="4" fill="#cfd8e6"/><rect x="642" y="246" width="36" height="4" fill="#f2c14e"/>
+<ellipse cx="588" cy="211" rx="10" ry="5.5" fill="#f2c14e"/>
+<path d="M588,208 L588,172 Q594,146 622,164 L651,244" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M648,246 L659,246 L657,242 Z" fill="#f2c14e"/>
+<path d="M660,245 L660,149" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M643,175 L643,223 L653,245 L658,245 L658,175 Z M677,175 L677,223 L667,245 L662,245 L662,175 Z" fill="#5d6b80" stroke="#9db6d4" stroke-width="1"/>
+<rect x="646" y="157" width="5" height="14" fill="#9db6d4"/><rect x="669" y="157" width="5" height="14" fill="#9db6d4"/>
+<path d="M686,205 l8,5 l-8,5 l8,5 l-8,5" fill="none" stroke="#ffb020" stroke-width="2"/>
+<text x="612.0" y="278" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">the capillary face</text><text x="612.0" y="295" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">crushes the wire onto</text><text x="612.0" y="312" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">the board pad</text>
+<rect x="702" y="20" width="164" height="300" rx="8" fill="none" stroke="#2a4468"/><text x="716" y="46" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">5</text><text x="734" y="46" font-size="15" fill="#eef2ff" text-anchor="start" font-weight="600">tail</text>
+<rect x="710" y="250" width="148" height="14" fill="#16233a" stroke="#2a4468"/><rect x="720" y="220" width="56" height="30" fill="#ff7a1a" fill-opacity="0.85"/><rect x="750" y="216" width="20" height="4" fill="#cfd8e6"/><rect x="814" y="246" width="36" height="4" fill="#f2c14e"/>
+<ellipse cx="760" cy="211" rx="10" ry="5.5" fill="#f2c14e"/>
+<path d="M760,208 L760,172 Q766,146 794,164 L823,244" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M820,246 L831,246 L829,242 Z" fill="#f2c14e"/>
+<path d="M832,246 L832,128" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M815,154 L815,202 L825,224 L830,224 L830,154 Z M849,154 L849,202 L839,224 L834,224 L834,154 Z" fill="#5d6b80" stroke="#9db6d4" stroke-width="1"/>
+<rect x="818" y="136" width="5" height="14" fill="#9db6d4"/><rect x="841" y="136" width="5" height="14" fill="#9db6d4"/>
+<text x="784.0" y="278" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">clamp open: the</text><text x="784.0" y="295" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">capillary rises and</text><text x="784.0" y="312" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">pays out a tail</text>
+<rect x="874" y="20" width="164" height="300" rx="8" fill="none" stroke="#2a4468"/><text x="888" y="46" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">6</text><text x="906" y="46" font-size="15" fill="#eef2ff" text-anchor="start" font-weight="600">tear</text>
+<rect x="882" y="250" width="148" height="14" fill="#16233a" stroke="#2a4468"/><rect x="892" y="220" width="56" height="30" fill="#ff7a1a" fill-opacity="0.85"/><rect x="922" y="216" width="20" height="4" fill="#cfd8e6"/><rect x="986" y="246" width="36" height="4" fill="#f2c14e"/>
+<ellipse cx="932" cy="211" rx="10" ry="5.5" fill="#f2c14e"/>
+<path d="M932,208 L932,172 Q938,146 966,164 L995,244" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M992,246 L1003,246 L1001,242 Z" fill="#f2c14e"/>
+<path d="M1004,212 L1004,98" fill="none" stroke="#f2c14e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M987,124 L987,172 L997,194 L1002,194 L1002,124 Z M1021,124 L1021,172 L1011,194 L1006,194 L1006,124 Z" fill="#5d6b80" stroke="#9db6d4" stroke-width="1"/>
+<rect x="996" y="106" width="5" height="14" fill="#9db6d4"/><rect x="1007" y="106" width="5" height="14" fill="#9db6d4"/>
+<text x="956.0" y="278" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">clamp shut: the wire</text><text x="956.0" y="295" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">breaks at the stitch,</text><text x="956.0" y="312" font-size="13" fill="#9db6d4" text-anchor="middle" font-weight="400">back to step 1</text>
+</svg>

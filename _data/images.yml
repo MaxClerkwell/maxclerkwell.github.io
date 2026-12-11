@@ -2461,3 +2461,39 @@
 - display: /assets/posts/szoss-first-shenzhen-open-source-silicon-meetup-november-2026/szoss-wafer.jpg
   post: szoss-first-shenzhen-open-source-silicon-meetup-november-2026
   rights: third-party
+- file: /assets/images/wire-bonding-gold-ball-aluminium-wedge-december-2026/reverse-wedge-bonds-eyepiece.jpg
+  display: /assets/posts/wire-bonding-gold-ball-aluminium-wedge-december-2026/reverse-wedge-bonds-eyepiece.jpg
+  post: wire-bonding-gold-ball-aluminium-wedge-december-2026
+  title: 'View through the eyepiece of a bonding microscope onto the corner of a pixel chip: a row of bond pads at very tight pitc'
+  description: 'View through the eyepiece of a bonding microscope onto the corner of a pixel chip: a row of bond pads at very tight pitch, each carrying an aluminium wedge bond, with the wires leaving side by side towards the board and almost touching each other — from the article “Gold Ball and Aluminium Wedge: How a Wire Bond Is Made” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/wire-bonding-gold-ball-aluminium-wedge-december-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - wire-bonding
+  - chip-on-board
+  - electronics
+  - pcb
+  - engineering
+  - education
+  dct_master: 22.8
+  dct_display: 14.1
+- file: /assets/images/atex-explosion-protection-intrinsic-safety-december-2026/ex-i-marking-cover.png
+  display: /assets/posts/atex-explosion-protection-intrinsic-safety-december-2026/ex-i-marking-cover.png
+  post: atex-explosion-protection-intrinsic-safety-december-2026
+  title: 'ex i marking cover — ATEX for Decision-Makers: What It Takes to Put Electronics into an Explosive Atmosphere'
+  description: 'Image from the article “ATEX for Decision-Makers: What It Takes to Put Electronics into an Explosive Atmosphere” by Stephan Bökelmann (MaxClerkwell).'
+  year: '2026'
+  source: https://maxclerkwell.tech/posts/atex-explosion-protection-intrinsic-safety-december-2026/
+  license: CC BY-SA 4.0
+  rights: own
+  keywords:
+  - atex
+  - intrinsic-safety
+  - electronics
+  - engineering
+  - sensors
+  - pcb
+  dct_master: 8.8
+  dct_display: 10.0

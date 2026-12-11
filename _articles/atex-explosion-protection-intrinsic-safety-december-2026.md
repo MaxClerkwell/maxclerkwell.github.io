@@ -3,6 +3,7 @@ title: "ATEX for Decision-Makers: What It Takes to Put Electronics into an Explo
 date: 2026-12-11
 author: "Stephan Bökelmann"
 description: "A plain-language introduction to ATEX for people who have to decide about a product for hazardous areas: the two directives, zones, groups and temperature classes, the types of protection, and three circuit-level requirements of intrinsic safety that drive cost and schedule."
+image: /assets/posts/atex-explosion-protection-intrinsic-safety-december-2026/ex-i-marking-cover.png
 tags: [atex, intrinsic-safety, electronics, engineering, sensors, pcb]
 keywords: "ATEX, 2014/34/EU, 1999/92/EC, IECEx, explosion protection, hazardous area, zones, gas groups, temperature class, equipment category, EPL, intrinsic safety, Ex i, IEC 60079-11, Zener barrier, creepage and clearance, ATEX product development"
 ---

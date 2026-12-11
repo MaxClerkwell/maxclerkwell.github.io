@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 384" width="1040" height="384" role="img" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<title>A normal stitch bond and a stitch on a ball bump</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9db6d4"/></marker></defs>
+<rect width="1040" height="384" fill="#0c1020"/>
+<text x="40" y="44" font-size="16" fill="#eef2ff" text-anchor="start" font-weight="700">Normal stitch, on the board</text>
+<text x="560" y="44" font-size="16" fill="#eef2ff" text-anchor="start" font-weight="700">Stitch on a bump (BSOB), on a die pad</text>
+<line x1="520" y1="24" x2="520" y2="360" stroke="#2a4468"/>
+<rect x="40" y="270" width="440" height="40" fill="#16233a" stroke="#2a4468"/>
+<text x="56" y="296" font-size="13" fill="#9db6d4" text-anchor="start" font-weight="400">board</text>
+<rect x="150" y="260" width="250" height="10" fill="#f2c14e"/>
+<text x="470" y="296" font-size="12" fill="#9db6d4" text-anchor="end" font-weight="400">gold finish on the bond pad</text>
+<path d="M215,107 L215,197 L248,257 L281,249 L281,107 Z M365,107 L365,197 L332,257 L299,249 L299,107 Z" fill="#5d6b80" stroke="#9db6d4"/>
+<text x="334" y="147" font-size="13" fill="#eef2ff" text-anchor="middle" font-weight="400">capillary</text>
+<path d="M90,187 Q180,217 244,253" fill="none" stroke="#f2c14e" stroke-width="9" stroke-linecap="round"/>
+<path d="M242,251 L282,258 L282,260 L240,260 Z" fill="#f2c14e"/>
+<path d="M290,255 L290,107" stroke="#f2c14e" stroke-width="9" fill="none"/>
+<path d="M281,260 L295,260 L295,251 L285,251 Z" fill="#f2c14e"/>
+<line x1="260" y1="269" x2="230" y2="320" stroke="#9db6d4"/>
+<text x="250" y="334" font-size="13" fill="#eef2ff" text-anchor="end" font-weight="400">stitch: the weld that carries the wire</text>
+<line x1="289" y1="263" x2="320" y2="344" stroke="#9db6d4"/>
+<text x="60" y="96" font-size="13" fill="#9db6d4" text-anchor="start" font-weight="400">wire from the</text>
+<text x="60" y="113" font-size="13" fill="#9db6d4" text-anchor="start" font-weight="400">ball on the die</text>
+<path d="M282,253 l-3,-3 m3,3 l3,-3" stroke="#ff5a5a" stroke-width="2" fill="none"/>
+<text x="140" y="348" font-size="1" fill="#eef2ff" text-anchor="start" font-weight="400"></text>
+<text x="230" y="360" font-size="13" fill="#eef2ff">tail bond: holds the wire until the tear</text>
+<line x1="294" y1="247" x2="386" y2="205" stroke="#ff5a5a" stroke-dasharray="4 3"/>
+<text x="390" y="199" font-size="13" fill="#ff5a5a" text-anchor="start" font-weight="400">the wire is thinnest</text>
+<text x="390" y="216" font-size="13" fill="#ff5a5a" text-anchor="start" font-weight="400">here and breaks</text>
+<rect x="560" y="240" width="440" height="70" fill="#ff7a1a" fill-opacity="0.8"/>
+<text x="576" y="298" font-size="13" fill="#1a1208" text-anchor="start" font-weight="600">die</text>
+<rect x="710" y="234" width="150" height="6" fill="#cfd8e6"/>
+<text x="866" y="238" font-size="12" fill="#9db6d4" text-anchor="start" font-weight="400">aluminium pad, about 1 µm</text>
+<path d="M741,234 Q735,208 763,204 L771,190 L799,190 L807,204 Q835,208 829,234 Z" fill="#f2c14e"/>
+<path d="M955,84 Q875,144 801,185" fill="none" stroke="#f2c14e" stroke-width="9" stroke-linecap="round"/>
+<path d="M805,182 L769,188 L769,191 L805,191 Z" fill="#f2c14e"/>
+<text x="576" y="96" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">1</text>
+<text x="594" y="96" font-size="13" fill="#eef2ff" text-anchor="start" font-weight="400">Place a ball on the pad and tear the wire off</text>
+<text x="594" y="113" font-size="13" fill="#eef2ff" text-anchor="start" font-weight="400">directly above it. That is the bump.</text>
+<text x="576" y="146" font-size="16" fill="#ffb020" text-anchor="start" font-weight="700">2</text>
+<text x="594" y="146" font-size="13" fill="#eef2ff" text-anchor="start" font-weight="400">Bond the wire elsewhere, then land</text>
+<text x="594" y="163" font-size="13" fill="#eef2ff" text-anchor="start" font-weight="400">its stitch on top of the bump.</text>
+<line x1="755" y1="220" x2="695" y2="194" stroke="#9db6d4"/>
+<text x="691" y="188" font-size="13" fill="#eef2ff" text-anchor="end" font-weight="400">gold bump</text>
+<text x="576" y="332" font-size="13" fill="#9db6d4" text-anchor="start" font-weight="400">Gold lands on gold, and the capillary never touches the chip.</text>
+</svg>
